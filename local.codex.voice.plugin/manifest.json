@@ -1,0 +1,60 @@
+{
+  "name": "GPT 语音助手 · 当前对话与动态云球",
+  "uuid": "local.codex.voice",
+  "version": "1.1.0",
+  "author": "dachudahu",
+  "description": "轻点蓝色声波，在当前对话里开始语音聊天。接通后会出现流动的蓝白云球。再点云球结束，连接中再点可取消。只想把说话转成文字，请用面板上的灰色麦克风。\n\n在 Mac 安装 FlexDesigner 和带有语音聊天入口的 ChatGPT 桌面版，登录后先试一次桌面语音。在「系统设置 → 隐私与安全性」中允许 ChatGPT 使用麦克风、FlexDesigner 使用辅助功能。安装插件，搜索「GPT 语音聊天」拖到页面，建议宽度 120，保存并上传到 Flexbar。\n\n优先使用当前可见的聊天。没有聊天页时才尝试新建。输入框有草稿或正在回答时，先等蓝色声波按钮出现。若小屏与桌面状态不同，请在桌面确认通话是否已结束。\n\n需要 macOS 14.2 或更高版本、FlexDesigner 2.0.1 或更高版本和兼容的 Codex 桌面界面。插件通过本机辅助功能操作语音按钮，通过桌面事件与音频活动判断通话状态。云球是状态动画，插件本身不录音。\n\n完整七键面板（含四个插件、按键图标和教程）\nhttps://github.com/1412105346-oss/flexbar-codex-power/raw/main/GPT-Panel-Mac.zip",
+  "entry": "backend/plugin.cjs",
+  "sdk": {
+    "version": "1.0.9"
+  },
+  "software": {
+    "minimumVersion": "2.0.1"
+  },
+  "os": [
+    {
+      "platform": "mac",
+      "minimumVersion": "14.2"
+    }
+  ],
+  "device": [
+    {
+      "name": "flexbar",
+      "version": "1.0.0"
+    }
+  ],
+  "keyLibrary": {
+    "title": "GPT 语音聊天",
+    "style": {
+      "icon": "data:image/png;base64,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"
+    },
+    "children": [
+      {
+        "title": "语音聊天",
+        "tip": "轻点在当前可见对话中开启语音聊天。没有显示聊天页时单独新建。接通后显示云球，再点结束语音。",
+        "cid": "local.codex.voice.orb",
+        "config": {
+          "keyType": "default",
+          "clickable": true,
+          "platform": [
+            "mac"
+          ]
+        },
+        "style": {
+          "icon": "data:image/png;base64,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",
+          "width": 120,
+          "bgColor": "#2f3133",
+          "fgColor": "#ffffff",
+          "iconSize": 60,
+          "showTitle": false,
+          "showEmoji": false,
+          "showIcon": true,
+          "foregroundOutline": false
+        },
+        "data": {}
+      }
+    ]
+  },
+  "local": {},
+  "repo": "https://github.com/1412105346-oss/flexbar-codex-voice.git"
+}
