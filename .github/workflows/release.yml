@@ -16,10 +16,10 @@ jobs:
         run: |
           cd local.codex.voice.plugin
           echo "1774a4b9d753c715444c3c9150a73aa473330d13aea961895f8ea05a61bd8312  backend/plugin.cjs" | sha256sum -c -
-          echo "107c480ae01f345c4e06d411a61bd42ec8d9bd59d4d70a33a4082f123159c7c1  resources/voice-bridge" | sha256sum -c -
+          echo "94b6b3425ad7b599b0a756a1ff856a2c73a125769260fe6ad66a3e4c6df1c5d5  resources/voice-bridge" | sha256sum -c -
           test -x resources/voice-bridge
           node --check backend/plugin.cjs
           zip -qr ../local.codex.voice.flexplugin manifest.json backend resources ui
           cd ..
           unzip -tq local.codex.voice.flexplugin
-          gh release create v1.1.0 local.codex.voice.flexplugin --target "$GITHUB_SHA" --title "v1.1.0 · GPT 语音助手 · 当前对话与动态云球" --notes "适用于 Mac 与 Flexbar。请下载 .flexplugin，使用 FlexDesigner 安装。详细说明和完整面板见仓库首页。"
+          gh release create v1.2.0 local.codex.voice.flexplugin --target "$GITHUB_SHA" --title "v1.2.0 · GPT 语音助手 · 当前对话与动态云球" --notes "七键面板新增跨窗口听写和发送。请下载 .flexplugin，使用 FlexDesigner 安装。详细说明和完整面板见仓库首页。"

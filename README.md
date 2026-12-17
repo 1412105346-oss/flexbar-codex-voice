@@ -2,15 +2,17 @@
 
 [下载单个插件](https://github.com/1412105346-oss/flexbar-codex-voice/releases/latest/download/local.codex.voice.flexplugin) · [下载完整七键面板](https://github.com/1412105346-oss/flexbar-codex-power/raw/main/GPT-Panel-Mac.zip) · [FlexGate 页面](https://flexgate.enilinx.com/home/page/detail/4c00b79eacf64d02b69d0361f56cf3d5)
 
+## 1.2.0 使用说明
+
+轻点蓝色声波，在当前对话开始语音聊天。连接时声波跳动，接通后变成流动的蓝白云球，再点结束。连接中再点可取消。没有可见聊天页时才尝试新建。
+
+1.2.0 增加七键面板的跨窗口听写和发送。打开 ChatGPT 桌面版并保留目标对话，切到其他应用后按住灰色麦克风，ChatGPT 会回到前台。松开结束听写，核对文字后轻点蓝色上箭头发送。插件识别不到输入框时会拦下已接管的发送操作。
+
+在 FlexDesigner 中更新同名插件，保留原来的语音助手、听写、发送三个按键。跨窗口功能依赖同页的语音助手、兼容的 USB Flexbar 和默认键位。灰色麦克风按下与松开各触发一次 ⌘⇧D，蓝色上箭头使用 Enter。请先在空白文本窗口测试。若驱动或权限不可用，原快捷键可能仍作用于前台应用。
+
+需要 macOS 14.2 或以上、FlexDesigner 2.0.1 或以上及支持语音的 ChatGPT 桌面版。按系统提示允许 FlexDesigner 使用辅助功能、ChatGPT 使用麦克风。插件在本机识别设备按键、语音状态和窗口控件，不记录键入内容。通话由 ChatGPT 处理。
+
 ![组件预览](preview.png)
-
-轻点蓝色声波，在当前对话里开始语音聊天。接通后会出现流动的蓝白云球。再点云球结束，连接中再点可取消。只想把说话转成文字，请用面板上的灰色麦克风。
-
-在 Mac 安装 FlexDesigner 和带有语音聊天入口的 ChatGPT 桌面版，登录后先试一次桌面语音。在「系统设置 → 隐私与安全性」中允许 ChatGPT 使用麦克风、FlexDesigner 使用辅助功能。安装插件，搜索「GPT 语音聊天」拖到页面，建议宽度 120，保存并上传到 Flexbar。
-
-优先使用当前可见的聊天。没有聊天页时才尝试新建。输入框有草稿或正在回答时，先等蓝色声波按钮出现。若小屏与桌面状态不同，请在桌面确认通话是否已结束。
-
-需要 macOS 14.2 或更高版本、FlexDesigner 2.0.1 或更高版本和兼容的 Codex 桌面界面。插件通过本机辅助功能操作语音按钮，通过桌面事件与音频活动判断通话状态。云球是状态动画，插件本身不录音。
 
 ## 搭配 GPT 控制面板
 
